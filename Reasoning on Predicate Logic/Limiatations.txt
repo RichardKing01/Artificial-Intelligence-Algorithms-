@@ -1,0 +1,15 @@
+The Interest was to see to what degree we can just play with strings in python to do these Logic engines. And as such, there were some constraints picked up; the limitations are as follows:
+
+Limitations of the Inference System
+
+This system works under simplified logical constraints and is not a complete first-order logic prover.
+
+Predicates with two arguments assume the first argument is the “carrier” of the attribute. Logical reasoning only propagates through the first argument.
+
+The system does not implement full variable unification. It relies on structured assumptions and string-based matching.
+
+Universal quantifiers are simplified and not fully instantiated across all possible entities.
+
+The engine is designed mainly for simple implication chains (Horn-style rules). More complex logical expressions may not behave correctly.
+
+It does not implement full CNF conversion, Skolemization, or a complete resolution algorithm.
